@@ -2,6 +2,16 @@
 
 All notable changes to ClarityDesk are documented here.
 
+## [1.3.9] - 2026-12-05
+
+### Changed
+
+Dependency and CI updates merged since v1.3.8, each with green checks:
+
+- security(deps): Lockfile auf kompatiblen Stand heben (Dependabot-Warnungen, cargo audit) (#106)
+
+---
+
 ## [1.3.8] - 2026-10-12
 
 ### Changed
