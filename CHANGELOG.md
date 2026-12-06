@@ -2,6 +2,20 @@
 
 All notable changes to ClarityDesk are documented here.
 
+## [1.3.11] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.3.10, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#110)
+- chore(ci): bump the actions group across 1 directory with 6 updates (#111)
+- chore(deps): bump the cargo group with 7 updates (#112)
+- fix(deps): Tauri-Pakete in Cargo.lock auf dem Release-Stand halten (#113)
+- chore(deps): bump the npm group across 1 directory with 11 updates (#103)
+
+---
+
 ## [1.3.10] - 2026-12-05
 
 ### Fixed
